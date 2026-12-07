@@ -421,6 +421,8 @@ figcaption { font-size: .9rem; color: var(--color-texto-suave); margin-top: .5re
 
 /* Ficha del plan: tabla de dos columnas con la etiqueta a la izquierda */
 .ficha tbody th { width: 13rem; background: var(--color-fondo-alt); }
+.ficha__lista { margin: 0; padding-left: 1.1rem; }
+.ficha__lista li + li { margin-top: .4rem; }
 
 /* ---------- Canción ---------- */
 .cancion {
