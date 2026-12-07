@@ -86,6 +86,12 @@ a { color: var(--color-principal); }
 .boton--instagram { background: var(--color-instagram); }
 .boton--youtube { background: var(--color-youtube); }
 
+/* ---------- Barra de contacto ---------- */
+.barra-contacto { background: #173d2d; color: #dfe6ef; font-size: .85rem; }
+.barra-contacto__interior { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-top: .4rem; padding-bottom: .4rem; }
+.barra-contacto a { color: #fff; text-decoration: none; font-weight: 600; }
+.barra-contacto a:hover { text-decoration: underline; }
+
 /* ---------- Cabecera ---------- */
 .cabecera {
   position: sticky;
@@ -165,6 +171,8 @@ a { color: var(--color-principal); }
   text-decoration: none;
   font-size: .95rem;
 }
+.portada__correo { margin: 1.5rem 0 0; font-size: .95rem; opacity: .9; }
+.portada__correo a { color: #fff; font-weight: 600; }
 .aviso:hover { background: rgba(255,255,255,.2); }
 
 /* Enlace "Ver en Instagram →" */
@@ -521,6 +529,17 @@ a.instagram-vacio:hover p { text-decoration: underline; }
 .boton--borde { background: transparent; color: var(--color-acento); border: 2px solid var(--color-acento); padding: calc(.7em - 2px) calc(1.4em - 2px); }
 .pie__correo { color: #fff; }
 
+/* ---------- Contacto por correo ---------- */
+.contacto-correo {
+  margin-top: 2rem;
+  display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap;
+  background: var(--color-fondo-alt);
+  border-radius: var(--radio);
+  padding: 1.5rem;
+}
+.contacto-correo h3 { margin-bottom: .3rem; }
+.contacto-correo p { margin: 0; color: var(--color-texto-suave); }
+
 /* ---------- Redes ---------- */
 .redes {
   display: grid;
@@ -620,6 +639,8 @@ a.instagram-vacio:hover p { text-decoration: underline; }
   .reto__media .hueco--alto { aspect-ratio: 4 / 3; }
   .pilares { grid-template-columns: 1fr; }
   .documento { grid-template-columns: 1fr; }
+  .barra-contacto__lugar { display: none; }
+  .barra-contacto__interior { justify-content: center; }
   .documento__portada { max-width: 240px; }
   .documento__datos { grid-template-columns: repeat(2, 1fr); }
   .galeria { grid-template-columns: repeat(2, 1fr); }
