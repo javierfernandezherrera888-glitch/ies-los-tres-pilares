@@ -680,19 +680,8 @@ a.instagram-vacio:hover p { text-decoration: underline; }
 }
 .cancion__cabecera p.etiqueta { color: var(--color-acento); }
 
-/* ---------- Diario del cronista (fuera de la ficción: registro real del trabajo) ---------- */
+/* ---------- Diario del cronista (registro real del trabajo del grupo) ---------- */
 .seccion--cronica { background: #e9f1ec; }
-.cronica__aviso {
-  display: inline-block;
-  margin: 0 0 1rem;
-  padding: .3rem .85rem;
-  border: 1.5px dashed var(--color-principal);
-  border-radius: 999px;
-  background: #fff;
-  color: var(--color-principal);
-  font-size: .8rem;
-  font-weight: 700;
-}
 .cronica__botones { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.2rem; }
 .cronica__equipo {
   max-width: 780px;
@@ -752,7 +741,8 @@ a.instagram-vacio:hover p { text-decoration: underline; }
 .cronica__firma { margin-bottom: 0; font-style: italic; opacity: .85; }
 
 /* Con 8 enlaces el menú no cabe por debajo de ~1180px: ahí se usa el botón de menú */
-.menu a { white-space: nowrap; }
+.menu { gap: .8rem; }
+.menu a { white-space: nowrap; font-size: .85rem; }
 .logo__texto { white-space: nowrap; }
 @media (max-width: 1180px) {
   .menu-boton { display: flex; }
