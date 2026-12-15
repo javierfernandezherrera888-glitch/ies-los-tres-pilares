@@ -679,3 +679,99 @@ a.instagram-vacio:hover p { text-decoration: underline; }
   .ficha td::before { display: none; }
 }
 .cancion__cabecera p.etiqueta { color: var(--color-acento); }
+
+/* ---------- Diario del cronista (fuera de la ficción: registro real del trabajo) ---------- */
+.seccion--cronica { background: #e9f1ec; }
+.cronica__aviso {
+  display: inline-block;
+  margin: 0 0 1rem;
+  padding: .3rem .85rem;
+  border: 1.5px dashed var(--color-principal);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--color-principal);
+  font-size: .8rem;
+  font-weight: 700;
+}
+.cronica__botones { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.2rem; }
+.cronica__equipo {
+  max-width: 780px;
+  margin-bottom: 2.5rem;
+  padding: 1.1rem 1.4rem;
+  background: #fff;
+  border-radius: var(--radio);
+  font-size: .95rem;
+}
+.cronica__equipo p { margin: .3rem 0; }
+
+.cronica { list-style: none; margin: 0; padding: 0; max-width: 780px; position: relative; }
+.cronica::before {
+  content: "";
+  position: absolute;
+  left: 7px; top: .6rem; bottom: 1rem;
+  width: 2px;
+  background: var(--color-principal);
+  opacity: .3;
+}
+.semana { position: relative; padding-left: 2.3rem; margin-bottom: 2rem; }
+.semana::before {
+  content: "";
+  position: absolute;
+  left: 0; top: .2rem;
+  width: 16px; height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  border: 3px solid var(--color-principal);
+}
+.semana--reto::before { background: var(--color-acento); border-color: var(--color-acento); }
+.semana__fecha {
+  margin: 0 0 .5rem;
+  font-size: .85rem;
+  font-weight: 700;
+  color: var(--color-acento);
+}
+.semana__caja { background: #fff; border-radius: var(--radio); padding: 1.4rem 1.5rem; }
+.semana__caja h3 { margin: 0 0 .8rem; font-family: var(--fuente-titulos); font-size: 1.3rem; color: var(--color-principal); }
+.semana__caja ul { padding-left: 1.2rem; }
+.semana__caja li { margin-bottom: .35rem; }
+.semana__enlaces { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; margin-bottom: 0; }
+.semana__fotos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.2rem; }
+.semana__fotos figure { margin: 0; }
+.semana__fotos img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radio); }
+.semana__fotos figcaption { margin-top: .4rem; font-size: .85rem; color: var(--color-texto-suave); }
+
+.cronica__reflexion {
+  max-width: 780px;
+  margin-top: 1rem;
+  padding: 1.6rem 1.8rem;
+  border-radius: var(--radio);
+  background: var(--color-principal);
+  color: #fff;
+}
+.cronica__reflexion h3 { margin: 0 0 .8rem; font-family: var(--fuente-titulos); font-size: 1.3rem; color: #fff; }
+.cronica__firma { margin-bottom: 0; font-style: italic; opacity: .85; }
+
+/* Con 8 enlaces el menú no cabe por debajo de ~1180px: ahí se usa el botón de menú */
+.menu a { white-space: nowrap; }
+.logo__texto { white-space: nowrap; }
+@media (max-width: 1180px) {
+  .menu-boton { display: flex; }
+  .menu {
+    position: absolute;
+    top: var(--alto-cabecera);
+    left: 0; right: 0;
+    flex-direction: column;
+    gap: 0;
+    background: var(--color-principal);
+    display: none;
+  }
+  .menu.abierto { display: flex; }
+  .menu a { padding: .9rem 16px; border-top: 1px solid rgba(255,255,255,.1); }
+}
+
+@media (max-width: 640px) {
+  .semana { padding-left: 1.8rem; }
+  .semana__caja { padding: 1.1rem 1.1rem; }
+  .semana__fotos { grid-template-columns: 1fr; }
+  .cronica__reflexion { padding: 1.3rem 1.2rem; }
+}
